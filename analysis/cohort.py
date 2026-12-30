@@ -1,4 +1,5 @@
 """Synthetic posting cohorts. No external inputs or production data."""
+import numpy as np
 import pandas as pd
 
 
@@ -47,3 +48,29 @@ def compare(frame):
     table = grouped.agg(postings=("job", "size"), missing=("missing", "sum"))
     table["rate"] = table.missing / table.postings
     return table.sort_values("missing", ascending=False)
+
+
+def draw_company_rates(group, repeats=2000, seed=42):
+    """Keep undefined rates as NaN, independently for each denominator."""
+    counts = group.groupby(["company", "career"]).agg(
+        n=("job", "size"),
+        first=("has_first_application", "sum"),
+        two=("has_2plus_applicants", "sum"),
+    ).unstack(fill_value=0)
+    if counts.empty:
+        raise ValueError("No companies to sample")
+    rng = np.random.default_rng(seed)
+    samples = np.full((repeats, 2, 3), np.nan)
+    for i in range(repeats):
+        ids = rng.integers(0, len(counts), size=len(counts))
+        totals = counts.iloc[ids].sum()
+        for j, career in enumerate(["경력", "신입,경력"]):
+            n = totals.get(("n", career), 0)
+            first = totals.get(("first", career), 0)
+            two = totals.get(("two", career), 0)
+            if n:
+                samples[i, j, 0] = first / n
+                samples[i, j, 2] = two / n
+            if first:
+                samples[i, j, 1] = two / first
+    return samples
