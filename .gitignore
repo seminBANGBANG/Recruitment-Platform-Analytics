@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+.env*
+data/
+*.csv
+*.xlsx
+*.parquet
+*.joblib
+*.pkl
+*.log
+*.ipynb
+*.pdf
+*.json
+!/analysis/first_application.ipynb
+!/deliverables/presentation.pdf
+!/deliverables/analysis-report.pdf
+!/docs/project.json

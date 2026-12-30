@@ -1,0 +1,28 @@
+{
+  "id": "recruitment-platform",
+  "title": "채용 플랫폼의 첫 지원 확보 문제 진단",
+  "title_en": "First Application Coverage",
+  "type": "데이터 분석 부트캠프 팀 프로젝트",
+  "summary": "공고를 등록한 뒤 첫 지원 기록을 확보하지 못한 경우가 얼마나 되는지, 어떤 직군에서 개선을 먼저 시험할지 검토했습니다. 공고별 등록 시점이 달라 누적 지원 건수를 그대로 비교하면 관찰 시간이 긴 공고에 유리합니다.",
+  "role": "공고별 30일 코호트와 고유 지원자 지표를 설계했습니다. 직군별 미확보 규모와 비율을 비교하고 경력조건별 차이를 살폈습니다. 공공 직종 분류와 내부 직군을 연결할 수 있는 범위도 검토했습니다.",
+  "skills": [
+    "코호트 설계",
+    "지표 정의",
+    "직군별 비교"
+  ],
+  "stack": [
+    "Python",
+    "pandas",
+    "Jupyter"
+  ],
+  "decision": "미확보 공고가 가장 많은 직군과 미확보 비율이 가장 높은 직군이 달랐습니다. 영향을 받는 공고의 규모를 기준으로 첫 검토 대상을 정하고 비율이 높은 소규모 직군은 별도 진단 대상으로 남겼습니다.",
+  "policy": "부트캠프에서 제공한 실제 기업의 마스킹된 데이터를 활용했습니다. 기업 식별 정보와 내부 지표는 공개하지 않습니다. 공개 코드와 수치 예제는 별도로 설계한 합성 데이터입니다.",
+  "featured_order": 2,
+  "paths": {
+    "readme": "README.md",
+    "case": "docs/case.md",
+    "presentation": "deliverables/presentation.pdf",
+    "report": "deliverables/analysis-report.pdf",
+    "notebook": "analysis/first_application.ipynb"
+  }
+}
