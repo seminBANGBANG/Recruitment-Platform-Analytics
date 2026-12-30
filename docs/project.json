@@ -23,6 +23,7 @@
     "case": "docs/case.md",
     "presentation": "deliverables/presentation.pdf",
     "report": "deliverables/analysis-report.pdf",
-    "notebook": "analysis/first_application.ipynb"
+    "notebook": "analysis/first_application.ipynb",
+    "team_presentation": "deliverables/team-presentation.pdf"
   }
 }
