@@ -26,6 +26,4 @@ results/
 !/docs/images/question-flow.png
 !/notebooks/01_first_application.ipynb
 !/notebooks/02_condition_check.ipynb
-!/original/01_posting_funnel.ipynb
-!/original/02_condition_review.ipynb
-!/original/03_career_check.ipynb
+!/original/**/*.ipynb

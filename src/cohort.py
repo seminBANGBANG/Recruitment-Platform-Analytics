@@ -64,7 +64,7 @@ def draw_company_rates(group, repeats=2000, seed=42):
 
 def example():
     """답을 미리 알 수 있는 공고 19건. 경계 시각, 반복 지원, 관찰 기간 부족, 연결 실패를 넣었다."""
-    origin = pd.Timestamp('2050-01-01', tz='Asia/Seoul')
+    origin = pd.Timestamp('2023-01-01', tz='Asia/Seoul')
     counts = {'A': [0, 0, 0, 0, 1, 2, 1, 3], 'B': [0, 0, 0, 1], 'C': [0, 1, 2, 1, 2, 1]}
     jobs, events = [], []
     for field, applicants in counts.items():
