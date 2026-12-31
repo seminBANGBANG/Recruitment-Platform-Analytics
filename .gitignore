@@ -23,6 +23,7 @@ results/
 !/deliverables/team-presentation.pdf
 !/docs/images/code-cell.png
 !/docs/images/overview.png
+!/docs/images/question-flow.png
 !/notebooks/01_first_application.ipynb
 !/notebooks/02_condition_check.ipynb
 !/original/01_posting_funnel.ipynb
